@@ -1,1 +1,1 @@
-[qwe](https://clen.ga)
+[qwe](http://clen.ga)
